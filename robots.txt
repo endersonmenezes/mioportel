@@ -1,0 +1,32 @@
+# robots.txt — Murilo Portel Advocacia
+# https://muriloportel.com.br/robots.txt
+
+# Regras gerais: todos os mecanismos de busca podem rastrear todo o site.
+User-agent: *
+Allow: /
+
+# Rastreadores de busca com IA / reference (permitidos explicitamente para clareza)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Rastreadores exclusivamente de treinamento (dados para LLMs) — bloqueados
+User-agent: CCBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+# Sitemap
+Sitemap: https://muriloportel.com.br/sitemap.xml

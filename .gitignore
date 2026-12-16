@@ -1,0 +1,33 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Node / build tools (caso use no futuro)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+dist/
+build/
+
+# Audit / temporary artifacts
+audit_output*.txt
+audit_results.json
+homepage.html
+rendered.html
+screenshots/
+visual_audit*.py
+
+# Auto-generated copies
+style.css
+sitemap_index.xml
