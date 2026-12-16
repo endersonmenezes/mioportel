@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T13:06:24-03:00",
+  "title": "Design System: MIO & PORTEL Advocacia",
+  "extensions": {
+    "colorMeta": {
+      "petrol": {
+        "role": "primary",
+        "displayName": "Petróleo Profundo",
+        "canonical": "#062E3C",
+        "oklch": "oklch(28.2% 0.0493 226.5)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0074 226.5)",
+          "oklch(26.4% 0.0256 226.5)",
+          "oklch(37.9% 0.0402 226.5)",
+          "oklch(49.3% 0.0483 226.5)",
+          "oklch(60.7% 0.0483 226.5)",
+          "oklch(72.1% 0.0402 226.5)",
+          "oklch(83.6% 0.0256 226.5)",
+          "oklch(95.0% 0.0074 226.5)"
+        ]
+      },
+      "brand": {
+        "role": "primary",
+        "displayName": "Azul da Marca",
+        "canonical": "#016087",
+        "oklch": "oklch(46.2% 0.0978 235.1)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0147 235.1)",
+          "oklch(26.4% 0.0507 235.1)",
+          "oklch(37.9% 0.0797 235.1)",
+          "oklch(49.3% 0.0957 235.1)",
+          "oklch(60.7% 0.0957 235.1)",
+          "oklch(72.1% 0.0797 235.1)",
+          "oklch(83.6% 0.0507 235.1)",
+          "oklch(95.0% 0.0147 235.1)"
+        ]
+      },
+      "structure": {
+        "role": "secondary",
+        "displayName": "Azul Estrutural",
+        "canonical": "#244D5B",
+        "oklch": "oklch(39.7% 0.0515 222.8)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0077 222.8)",
+          "oklch(26.4% 0.0267 222.8)",
+          "oklch(37.9% 0.0419 222.8)",
+          "oklch(49.3% 0.0504 222.8)",
+          "oklch(60.7% 0.0504 222.8)",
+          "oklch(72.1% 0.0419 222.8)",
+          "oklch(83.6% 0.0267 222.8)",
+          "oklch(95.0% 0.0077 222.8)"
+        ]
+      },
+      "mist": {
+        "role": "tertiary",
+        "displayName": "Névoa Azulada",
+        "canonical": "#A9C7D2",
+        "oklch": "oklch(81.1% 0.0358 222.0)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0054 222.0)",
+          "oklch(26.4% 0.0186 222.0)",
+          "oklch(37.9% 0.0292 222.0)",
+          "oklch(49.3% 0.0351 222.0)",
+          "oklch(60.7% 0.0351 222.0)",
+          "oklch(72.1% 0.0292 222.0)",
+          "oklch(83.6% 0.0186 222.0)",
+          "oklch(95.0% 0.0054 222.0)"
+        ]
+      },
+      "ice": {
+        "role": "neutral",
+        "displayName": "Gelo",
+        "canonical": "#E8EEED",
+        "oklch": "oklch(94.4% 0.0065 185.3)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0010 185.3)",
+          "oklch(26.4% 0.0034 185.3)",
+          "oklch(37.9% 0.0053 185.3)",
+          "oklch(49.3% 0.0064 185.3)",
+          "oklch(60.7% 0.0064 185.3)",
+          "oklch(72.1% 0.0053 185.3)",
+          "oklch(83.6% 0.0034 185.3)",
+          "oklch(95.0% 0.0010 185.3)"
+        ]
+      },
+      "mineral": {
+        "role": "neutral",
+        "displayName": "Branco Mineral",
+        "canonical": "#F5F7F5",
+        "oklch": "oklch(97.4% 0.0034 145.5)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0005 145.5)",
+          "oklch(26.4% 0.0018 145.5)",
+          "oklch(37.9% 0.0028 145.5)",
+          "oklch(49.3% 0.0033 145.5)",
+          "oklch(60.7% 0.0033 145.5)",
+          "oklch(72.1% 0.0028 145.5)",
+          "oklch(83.6% 0.0018 145.5)",
+          "oklch(95.0% 0.0005 145.5)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Branco Puro",
+        "canonical": "#FFFFFF",
+        "oklch": "oklch(100.0% 0.0000 89.9)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0000 89.9)",
+          "oklch(26.4% 0.0000 89.9)",
+          "oklch(37.9% 0.0000 89.9)",
+          "oklch(49.3% 0.0000 89.9)",
+          "oklch(60.7% 0.0000 89.9)",
+          "oklch(72.1% 0.0000 89.9)",
+          "oklch(83.6% 0.0000 89.9)",
+          "oklch(95.0% 0.0000 89.9)"
+        ]
+      },
+      "petrol-deep": {
+        "role": "neutral",
+        "displayName": "Petróleo Abissal",
+        "canonical": "#031F2B",
+        "oklch": "oklch(22.5% 0.0408 229.9)",
+        "tonalRamp": [
+          "oklch(15.0% 0.0061 229.9)",
+          "oklch(26.4% 0.0212 229.9)",
+          "oklch(37.9% 0.0332 229.9)",
+          "oklch(49.3% 0.0399 229.9)",
+          "oklch(60.7% 0.0399 229.9)",
+          "oklch(72.1% 0.0332 229.9)",
+          "oklch(83.6% 0.0212 229.9)",
+          "oklch(95.0% 0.0061 229.9)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero and legal-page H1s only; Bodoni Moda 400, clamp(3rem, 4.3vw, 4.25rem), capped at ~13.5ch."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section H2s in the 36% index rail; clamp(2.5rem, 4.5vw, 4.5rem), balance-wrapped."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card and row H3s (services, practice areas, team names); clamp(1.85rem, 2.7vw, 2.5rem)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Archivo 400 at 1rem/1.65; institutional paragraphs 0.9375rem/1.7, max 65ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tracked uppercase wayfinding text at 0.6875rem: nav links, indices, OAB numbers, contact labels (0.08–0.32em tracking)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-contact",
+        "value": "0 8px 24px rgb(0 0 0 / 22%)",
+        "purpose": "The system's only shadow; belongs exclusively to the mobile contact bar."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-standard",
+        "value": "cubic-bezier(0.22, 0.61, 0.36, 1)",
+        "purpose": "Default easing for every hover/focus/state transition."
+      },
+      {
+        "name": "duration-state",
+        "value": "180ms",
+        "purpose": "Standard transition duration for color/background/border/opacity state changes."
+      },
+      {
+        "name": "panel-light-in",
+        "value": "background-color 900ms cubic-bezier(0.22, 0.61, 0.36, 1)",
+        "purpose": "One-time hero monogram panel illumination on load (petrol to brand); nothing starts hidden."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce collapses all animation/transition durations to 0.01ms and disables smooth scroll",
+        "purpose": "Motion only changes light and state; reduced-motion users get the final state immediately."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "380px"
+      },
+      {
+        "name": "mobile",
+        "value": "720px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "laptop",
+        "value": "1050px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button (light)",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "The only button variant: an ice-filled square rectangle with petrol text, used on every dark field (hero, contact, mobile bar). Hover flips ice to white.",
+      "html": "<a class=\"ds-btn\" href=\"https://wa.me/554430317751\">Iniciar uma conversa <svg class=\"ds-icon\" viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 12 12 4M5 4h7v7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; min-height: 52px; align-items: center; justify-content: center; gap: 0.75rem; padding: 0.9rem 1.35rem; border: 1px solid var(--ice, #E8EEED); border-radius: 0; background: var(--ice, #E8EEED); color: var(--petrol, #062E3C); font-family: \"Archivo\", \"Avenir Next\", \"Segoe UI\", sans-serif; font-size: 0.875rem; font-weight: 600; line-height: 1.3; text-decoration: none; transition: background-color 180ms cubic-bezier(0.22, 0.61, 0.36, 1), border-color 180ms cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-btn:hover { background: var(--white, #FFFFFF); border-color: var(--white, #FFFFFF); }\n.ds-btn :focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }\n.ds-btn .ds-icon { width: 1em; height: 1em; flex: 0 0 auto; }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Inline action link with a permanent 1px bottom-border rule instead of an underline. Ice on petrol contexts (hero, contact, footer), petrol on mineral; hover shifts toward mist on dark. Always carries the diagonal-arrow marker.",
+      "html": "<a class=\"ds-text-link\" href=\"#atuacao\">Conhecer a atuação <svg class=\"ds-icon\" viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M8 2v12m-5-5 5 5 5-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a>",
+      "css": ".ds-text-link { display: inline-flex; min-height: 44px; align-items: center; gap: 0.65rem; border-bottom: 1px solid currentColor; color: var(--ice, #E8EEED); font-family: \"Archivo\", \"Avenir Next\", \"Segoe UI\", sans-serif; font-size: 0.875rem; font-weight: 500; line-height: 1.4; text-decoration: none; transition: color 180ms cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-text-link:hover { color: var(--mist, #A9C7D2); }\n.ds-text-link :focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }\n.ds-text-link .ds-icon { width: 1em; height: 1em; flex: 0 0 auto; }"
+    },
+    {
+      "name": "Top Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Fixed 84px petrol bar (72px at <=720px) with monogram + Bodoni wordmark, tracked uppercase mist links with a left-origin underline on hover/aria-current, and one inverted ice contact pill. At <=720px the list becomes a native popover panel (class fallback without support) with backdrop, Escape/outside-click close, and focus returned to the toggle.",
+      "html": "<header class=\"ds-nav\"><div class=\"ds-nav__inner\">\n<a class=\"ds-nav__brand\" href=\"#topo\"><span class=\"ds-nav__name\">MIO <span>&amp;</span> PORTEL<small>Advocacia</small></span></a>\n<nav aria-label=\"Navegação principal\"><ul class=\"ds-nav__links\">\n<li><a href=\"#quem-somos\">Quem somos</a></li>\n<li><a href=\"#atuacao\">Atuação</a></li>\n<li><a href=\"#modalidades\">Modalidades</a></li>\n<li><a href=\"#equipe\">Equipe</a></li>\n<li><a class=\"ds-nav__contact\" href=\"#contato\">Contato <svg class=\"ds-icon\" viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 12 12 4M5 4h7v7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></li>\n</ul></nav>\n<span class=\"ds-nav__locale\">Maringá · PR</span>\n</div></header>",
+      "css": ".ds-nav { position: relative; background: var(--petrol, #062E3C); border-bottom: 1px solid rgb(169 199 210 / 25%); color: var(--ice, #E8EEED); font-family: \"Archivo\", \"Avenir Next\", \"Segoe UI\", sans-serif; }\n.ds-nav__inner { display: grid; max-width: 1380px; margin-inline: auto; padding-inline: clamp(1.25rem, 3.5vw, 3.5rem); grid-template-columns: auto 1fr auto; align-items: center; gap: 2rem; min-height: 84px; }\n.ds-nav__brand { display: inline-flex; min-height: 44px; align-items: center; gap: 0.85rem; text-decoration: none; }\n.ds-nav__name { font-family: \"Bodoni Moda\", \"Bodoni 72\", Didot, serif; font-size: 0.9375rem; letter-spacing: 0.055em; line-height: 1.1; white-space: nowrap; }\n.ds-nav__name > span { color: var(--mist, #A9C7D2); }\n.ds-nav__name small { display: block; margin-top: 0.35rem; font-family: \"Archivo\", \"Avenir Next\", \"Segoe UI\", sans-serif; font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.32em; text-transform: uppercase; }\n.ds-nav__links { display: flex; justify-self: center; align-items: center; gap: clamp(1rem, 2vw, 2rem); list-style: none; margin: 0; padding: 0; }\n.ds-nav__links a { position: relative; display: inline-flex; min-height: 44px; align-items: center; gap: 0.4rem; color: var(--mist, #A9C7D2); font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.08em; text-decoration: none; text-transform: uppercase; transition: color 180ms cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-nav__links a::after { position: absolute; inset: auto 0 5px; height: 1px; background: currentColor; content: \"\"; transform: scaleX(0); transform-origin: left; transition: transform 180ms cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-nav__links a:hover, .ds-nav__links a[aria-current] { color: var(--ice, #E8EEED); }\n.ds-nav__links a:hover::after, .ds-nav__links a[aria-current]::after { transform: scaleX(1); }\n.ds-nav__links a :focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }\n.ds-nav__contact { padding-inline: 1rem; background: var(--ice, #E8EEED); color: var(--petrol, #062E3C) !important; transition: background-color 180ms cubic-bezier(0.22, 0.61, 0.36, 1) !important; }\n.ds-nav__contact::after { display: none; }\n.ds-nav__contact:hover { background: var(--white, #FFFFFF); }\n.ds-nav__contact .ds-icon { width: 0.875rem; height: 0.875rem; }\n.ds-nav__locale { color: var(--mist, #A9C7D2); font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; }"
+    },
+    {
+      "name": "Practice Directory Row",
+      "kind": "custom",
+      "description": "Ledger row of the practice directory on ice: tabular brand-blue numeral, Bodoni title, 54ch description, arrow marker. Hover/focus inverts the whole row to brand blue with ice text.",
+      "html": "<ol class=\"ds-practice\">\n<li class=\"ds-practice__row\"><span class=\"ds-practice__num\">01</span><h3>Direito do Trabalho</h3><p>Gestão preventiva de passivo trabalhista, contencioso estratégico e adequação de rotinas de pessoal.</p><svg class=\"ds-practice__marker\" viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 12 12 4M5 4h7v7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></li>\n</ol>",
+      "css": ".ds-practice { margin: 0; padding: 0; list-style: none; border-bottom: 1px solid rgb(36 77 91 / 28%); font-family: \"Archivo\", \"Avenir Next\", \"Segoe UI\", sans-serif; }\n.ds-practice__row { display: grid; padding: 2rem 1rem; border-top: 1px solid rgb(36 77 91 / 28%); grid-template-columns: 3rem minmax(230px, 1.1fr) minmax(0, 1fr) 1.25rem; align-items: baseline; gap: clamp(1rem, 3vw, 3rem); transition: color 180ms cubic-bezier(0.22, 0.61, 0.36, 1), background-color 180ms cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-practice__num { color: var(--brand, #016087); font-size: 0.75rem; font-variant-numeric: tabular-nums; font-weight: 600; letter-spacing: 0.12em; }\n.ds-practice__row h3 { margin: 0; font-family: \"Bodoni Moda\", \"Bodoni 72\", Didot, serif; font-size: clamp(1.55rem, 2.5vw, 2.15rem); font-weight: 400; line-height: 1.18; letter-spacing: -0.02em; }\n.ds-practice__row p { margin: 0; max-width: 54ch; color: var(--structure, #244D5B); font-size: 0.875rem; line-height: 1.7; }\n.ds-practice__marker { width: 1.125rem; height: 1.125rem; opacity: 0.45; transition: opacity 180ms cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-practice__row:hover { color: var(--ice, #E8EEED); background: var(--brand, #016087); }\n.ds-practice__row:hover p, .ds-practice__row:hover .ds-practice__num { color: var(--ice, #E8EEED); }\n.ds-practice__row:hover .ds-practice__marker { opacity: 1; }"
+    },
+    {
+      "name": "Services Bay",
+      "kind": "card",
+      "description": "One cell of the 3-column modalidades grid: borders only (1px structure at 30%), no card chrome, min-height 390px, numeral / Bodoni title / description / pinned uppercase caption. Hover swaps mineral to ice.",
+      "html": "<div class=\"ds-services\"><article class=\"ds-services__item\">\n<span class=\"ds-services__num\">01</span>\n<h3>Treinamentos</h3>\n<p>Capacitação sobre um segmento específico que a empresa necessita ou possui interesse em aprofundar.</p>\n<span class=\"ds-services__caption\">Conhecimento aplicado</span>\n</article></div>",
+      "css": ".ds-services { display: grid; border-top: 1px solid rgb(36 77 91 / 30%); border-left: 1px solid rgb(36 77 91 / 30%); grid-template-columns: repeat(3, minmax(0, 1fr)); font-family: \"Archivo\", \"Avenir Next\", \"Segoe UI\", sans-serif; background: var(--mineral, #F5F7F5); }\n.ds-services__item { display: flex; min-height: 390px; padding: clamp(1.75rem, 3vw, 2.75rem); border-right: 1px solid rgb(36 77 91 / 30%); border-bottom: 1px solid rgb(36 77 91 / 30%); flex-direction: column; transition: background-color 180ms cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-services__item:hover { background: var(--ice, #E8EEED); }\n.ds-services__num { margin-bottom: 4rem; color: var(--brand, #016087); font-size: 0.75rem; font-variant-numeric: tabular-nums; font-weight: 600; letter-spacing: 0.14em; }\n.ds-services__item h3 { margin: 0; font-family: \"Bodoni Moda\", \"Bodoni 72\", Didot, serif; font-size: clamp(1.85rem, 2.7vw, 2.5rem); font-weight: 400; line-height: 1.15; letter-spacing: -0.025em; }\n.ds-services__item p { max-width: 48ch; margin: 1.5rem 0 0; color: var(--structure, #244D5B); font-size: 0.9375rem; }\n.ds-services__caption { margin-top: auto; padding-top: 1.5rem; color: var(--brand, #016087); font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }"
+    },
+    {
+      "name": "Team Member Card",
+      "kind": "card",
+      "description": "Real portrait in a 4:5 ice frame (object-fit cover, object-position center 20%), Bodoni name, brand-blue OAB line, text-link email. The photo frame below renders empty — the build fills it with assets/murilo-portel.webp / jordana-mio.webp.",
+      "html": "<article class=\"ds-team\">\n<div class=\"ds-team__photo\" role=\"img\" aria-label=\"Retrato de Murilo Portel, advogado da MIO &amp; PORTEL\"></div>\n<div class=\"ds-team__info\">\n<div><h3>Murilo Portel</h3><p class=\"ds-team__oab\">OAB/PR 94.078</p></div>\n<a class=\"ds-team__mail\" href=\"mailto:murilo@muriloportel.com.br\">murilo@muriloportel.com.br <svg class=\"ds-icon\" viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 12 12 4M5 4h7v7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a>\n</div>\n</article>",
+      "css": ".ds-team { font-family: \"Archivo\", \"Avenir Next\", \"Segoe UI\", sans-serif; }\n.ds-team__photo { overflow: hidden; aspect-ratio: 4 / 5; background: var(--ice, #E8EEED); }\n.ds-team__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }\n.ds-team__info { display: flex; align-items: start; justify-content: space-between; gap: 1.5rem; padding-top: 1.75rem; }\n.ds-team__info h3 { margin: 0; font-family: \"Bodoni Moda\", \"Bodoni 72\", Didot, serif; font-size: clamp(1.9rem, 3vw, 2.75rem); font-weight: 400; line-height: 1.15; letter-spacing: -0.025em; }\n.ds-team__oab { margin: 0.5rem 0 0; color: var(--brand, #016087); font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }\n.ds-team__mail { display: inline-flex; min-height: 44px; align-items: center; gap: 0.65rem; border-bottom: 1px solid currentColor; color: var(--petrol, #062E3C); font-size: 0.875rem; font-weight: 500; line-height: 1.4; text-decoration: none; overflow-wrap: anywhere; transition: color 180ms cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-team__mail:hover { color: var(--mist, #A9C7D2); }\n.ds-team__mail :focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }\n.ds-team__mail .ds-icon { width: 1em; height: 1em; flex: 0 0 auto; }"
+    },
+    {
+      "name": "Contact Grid",
+      "kind": "custom",
+      "description": "2x2 cell grid on petrol drawn with 1px mist-25% borders; each cell pairs a mist uppercase label with an ice link or address block. Collapses to one column at <=720px.",
+      "html": "<address class=\"ds-contact\">\n<div><span class=\"ds-contact__label\">E-mail</span><a href=\"mailto:contato@muriloportel.com.br\">contato@muriloportel.com.br</a></div>\n<div><span class=\"ds-contact__label\">Telefone</span><a href=\"tel:+554430317751\">(44) 3031-7751</a></div>\n<div><span class=\"ds-contact__label\">WhatsApp</span><a href=\"https://wa.me/554430317751\">(44) 3031-7751 <svg class=\"ds-icon\" viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 12 12 4M5 4h7v7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div>\n<div><span class=\"ds-contact__label\">Endereço</span><p>Av. Cerro Azul, 572, Sala 17<br>Zona 02 · Maringá, PR</p></div>\n</address>",
+      "css": ".ds-contact { display: grid; margin: 0; border-top: 1px solid rgb(169 199 210 / 25%); border-left: 1px solid rgb(169 199 210 / 25%); grid-template-columns: repeat(2, minmax(0, 1fr)); font-family: \"Archivo\", \"Avenir Next\", \"Segoe UI\", sans-serif; font-style: normal; background: var(--petrol, #062E3C); color: var(--ice, #E8EEED); }\n.ds-contact > div { min-width: 0; min-height: 145px; padding: 1.5rem; border-right: 1px solid rgb(169 199 210 / 25%); border-bottom: 1px solid rgb(169 199 210 / 25%); }\n.ds-contact__label { display: block; margin-bottom: 1rem; color: var(--mist, #A9C7D2); font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }\n.ds-contact a, .ds-contact p { margin: 0; color: var(--ice, #E8EEED); font-size: 0.875rem; line-height: 1.65; overflow-wrap: anywhere; }\n.ds-contact a .ds-icon { width: 1em; height: 1em; vertical-align: -0.15em; }\n.ds-contact a { text-decoration-thickness: 1px; text-underline-offset: 0.25em; }\n.ds-contact a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }"
+    },
+    {
+      "name": "Mobile Contact Bar",
+      "kind": "custom",
+      "description": "Fixed WhatsApp bar visible only at <=720px between 65% of the hero and the contact section (JS toggles .is-visible). Carries the system's only shadow; body gains bottom padding so it never covers content.",
+      "html": "<a class=\"ds-mobile-contact is-visible\" href=\"https://wa.me/554430317751\">Falar com o escritório <svg class=\"ds-icon\" viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 12 12 4M5 4h7v7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a>",
+      "css": ".ds-mobile-contact { position: fixed; inset: auto 0.75rem 0.75rem; z-index: 80; display: none; min-height: 52px; align-items: center; justify-content: center; gap: 0.65rem; border: 1px solid var(--mist, #A9C7D2); background: var(--ice, #E8EEED); color: var(--petrol, #062E3C); box-shadow: 0 8px 24px rgb(0 0 0 / 22%); font-family: \"Archivo\", \"Avenir Next\", \"Segoe UI\", sans-serif; font-size: 0.875rem; font-weight: 600; text-decoration: none; }\n.ds-mobile-contact.is-visible { display: flex; }\n.ds-mobile-contact :focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }\n.ds-mobile-contact .ds-icon { width: 1em; height: 1em; flex: 0 0 auto; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Recepção corporativa",
+    "overview": "The site behaves as the reception and directory of a modernist corporate tower: it orients with precision, presents the people, and keeps contact immediate. Large flat fields of deep petrol and brand blue stand in for glass and lacquered panels; thin structural hairlines stand in for mullions and brushed metal. The direction contract's \"blued glass\" and \"brushed metal\" are realized purely tonally — the build is matte, flat color with no gradients, texture, or translucency.\n\nThe layout is editorial and asymmetric. A narrow index rail (36%) carries the section heading; a wide field (64%) carries the content, separated by a 1px hairline. The vector MP monogram appears at architectural scale in the hero; the real team portraits carry the human texture. Content is fully legible without JavaScript or motion — animation only ever changes light and state, never reveals or hides information.\n\nThe page refuses the generic centered law-firm hero and the category's clichés. There is no gold, no scales, no gavel, no stock photography, no rounded cards, no drop shadows.",
+    "keyCharacteristics": [
+      "Deep petrol fields ({colors.petrol}) alternating with mineral and ice reading planes.",
+      "Bodoni Moda editorial display against Archivo functional grotesque; both self-hosted WOFF2.",
+      "1px structural hairlines and perfectly square corners; zero border-radius and (except one) zero shadows.",
+      "Numbered wayfinding indices and roman-numeral cadence in the values sequence.",
+      "Real team portraits at protagonist scale (4:5 frames, face-focused, object-position: center 20%).",
+      "Direct external contact everywhere (WhatsApp, phone, mailto); a fixed WhatsApp bar follows the scroll on mobile."
+    ],
+    "rules": [
+      {
+        "name": "The Active Panel Rule",
+        "body": "Brand blue appears only as active surfaces — the hero monogram panel, hovered practice rows, section indices, and the text cursor's selection. Inert surfaces are petrol, mineral, or ice; brand blue never backgrounds passive content.",
+        "section": "colors"
+      },
+      {
+        "name": "Never State By Blue Alone",
+        "body": "Brand blue never communicates selection or state by itself. Current navigation pairs aria-current with an underline (and an em-dash on mobile), practice rows invert their entire row, and focus always shows the 3px outline.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Voice Rule",
+        "body": "Bodoni Moda is reserved for display-scale moments (display, headline, title, lead, values, numerals on dark). Archivo carries everything functional. Neither substitutes for the other, and no third typeface enters the system.",
+        "section": "typography"
+      },
+      {
+        "name": "Tighten As It Grows",
+        "body": "Display sizes are capped in ch (13.5ch H1, 13ch H2) and balance-wrapped; tracking tightens to -0.035em as size climbs. Body text never exceeds ~68ch.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Reception Rule",
+        "body": "Surfaces are flat at rest and stay flat in every state. The only permitted depth cues are tone shifts, hairlines, and the one mobile-bar shadow; hover changes background color, never elevation.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Square Edge Rule",
+        "body": "All corners stay square (0 radius). Structure comes from lines and fields, never from curves; if a design wants softness, it must come from tone, not geometry.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do split editorial sections 36% index rail / 64% content field with a 1px hairline between them.",
+      "Do keep every corner square and every surface flat; use tone and hairlines for structure.",
+      "Do reserve brand blue ({colors.brand}) for active panels, indices, numerals, and selection — and always pair state with an underline, full-row inversion, or focus outline.",
+      "Do keep contact direct and visible: WhatsApp button in the hero and contact section, phone/mailto links, and the mobile contact bar between them.",
+      "Do preserve the type contract: Bodoni Moda at display scale only, Archivo for everything functional, self-hosted WOFF2 with system fallbacks.",
+      "Do keep transitions at 180ms on the standard ease and honor prefers-reduced-motion by removing them.",
+      "Do use the real vector monogram/signature artwork (mark.svg, mark-white.svg, logo-white.svg) — never typeset the logo."
+    ],
+    "donts": [
+      "Don't round corners, add drop shadows (the mobile contact bar's is the sole exception), or use gradients and glass/translucency effects.",
+      "Don't use gold, scales, gavels, column imagery, or stock photography — the world's only imagery is the real team portraits.",
+      "Don't let the panels degrade into a generic centered hero or a uniform card grid; the asymmetric split and ledger rows are the layout.",
+      "Don't set body copy in Bodoni Moda or headings in Archivo, and don't introduce a third typeface.",
+      "Don't hide content behind interaction: every section renders fully without JavaScript, and motion only changes light and state."
+    ]
+  }
+}
