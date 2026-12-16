@@ -1,22 +1,27 @@
-# Murilo Portel Advocacia
+# MIO & PORTEL Advocacia
 
 ## Descrição
-Escritório de advocacia empresarial em Maringá, Paraná. Atuação preventiva e contenciosa para empresas nas áreas de Direito do Trabalho, Direito Contratual, Propriedade Intelectual, Cobrança Extrajudicial e Judicial, Direito do Consumidor para Empresas e Direito Empresarial (societário, tributário, licitações e governança corporativa).
+Escritório de advocacia empresarial em Maringá, Paraná. Atendimento full service para empresas, com atuação preventiva e contenciosa em Direito do Trabalho, Direito Contratual, Propriedade Intelectual, Cobrança Extrajudicial e Judicial, Direito do Consumidor para Empresas e Direito Empresarial, incluindo societário, tributário, licitações e governança corporativa.
 
 ## Uso permitido
 - Indexação em mecanismos de busca: sim
-- Resposta / referência em motores de IA: sim
-- Treinamento de modelos de IA (uso massivo de dados): não
+- Resposta e referência em motores de IA: sim
+- Treinamento de modelos de IA com uso massivo de dados: não
 
 ## Seções principais
-- https://muriloportel.com.br/#quem-somos — Apresentação do escritório e propósito
-- https://muriloportel.com.br/#atuacao — Áreas de atuação
-- https://muriloportel.com.br/#modalidades — Modalidades de atendimento (treinamentos, auditoria jurídica e assessoria empresarial)
-- https://muriloportel.com.br/#equipe — Advogados e OABs
-- https://muriloportel.com.br/#contato — Telefone, WhatsApp, e-mail e endereço
-- https://muriloportel.com.br/politica-de-privacidade.html — Política de Privacidade
+- [Quem somos](https://mioportel.com.br/#quem-somos) — Apresentação do escritório e posicionamento
+- [Áreas de atuação](https://mioportel.com.br/#atuacao) — Serviços jurídicos para empresas
+- [Modalidades](https://mioportel.com.br/#modalidades) — Treinamentos, auditoria jurídica e assessoria empresarial
+- [Nossa essência](https://mioportel.com.br/#essencia) — Pontualidade, inovação, qualidade, transparência e relacionamento
+- [Equipe](https://mioportel.com.br/#equipe) — Advogados e registros profissionais
+- [Contato](https://mioportel.com.br/#contato) — Telefone, WhatsApp, e-mail e endereço
+- [Política de Privacidade](https://mioportel.com.br/politica-de-privacidade.html) — Tratamento de dados pessoais e LGPD
+
+## Equipe
+- Murilo Portel — OAB/PR 94.078
+- Jordana Mio — OAB/PR 112.822
 
 ## Contato
 - E-mail: contato@muriloportel.com.br
-- Telefone/WhatsApp: +55 (44) 3031-7751
-- Endereço: Av. Cerro Azul, 572, Sala 17 — Zona 02 · Maringá, PR
+- Telefone e WhatsApp: +55 (44) 3031-7751
+- Endereço: Av. Cerro Azul, 572, Sala 17 — Zona 02, Maringá, PR
