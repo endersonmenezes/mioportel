@@ -30,3 +30,7 @@ visual_audit*.py
 
 # Auto-generated copies
 sitemap_index.xml
+
+# Impeccable working artifacts
+.impeccable/brand/
+.impeccable/reference/
