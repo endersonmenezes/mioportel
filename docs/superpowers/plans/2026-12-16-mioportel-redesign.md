@@ -14,7 +14,7 @@
 
 - Manter página única, GitHub Pages, português do Brasil e a política separada.
 - Usar `#016087` como azul canônico da arte e da interface.
-- Preservar telefone, WhatsApp, OABs, endereço e e-mails `@muriloportel.com.br`.
+- Preservar telefone, WhatsApp, OABs e endereço; usar e-mails `@mioportel.com.br`.
 - Preservar a assinatura vertical; não inventar um lockup horizontal.
 - Não adicionar fatos, clientes, resultados, avaliações, FAQPage ou dependências de runtime.
 - Todo o conteúdo permanece visível sem JavaScript e com movimento reduzido.

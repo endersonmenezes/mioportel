@@ -20,7 +20,7 @@ Site estático de página única da **MIO & PORTEL Advocacia**, publicado em `ht
 
 A assinatura vertical e o monograma foram derivados do arquivo fornecido `Logotipo elegante MIO & PORTEL Advocacia.png`. Os SVGs contêm paths reais, sem imagem raster embutida. Archivo e Bodoni Moda são auto-hospedadas com suas licenças OFL.
 
-Os e-mails `@muriloportel.com.br` e os perfis sociais existentes foram preservados deliberadamente nesta etapa. As URLs públicas, canonicals, dados estruturados e arquivos de indexação usam `mioportel.com.br`.
+Os e-mails usam o domínio `@mioportel.com.br`, e os perfis sociais existentes foram preservados. As URLs públicas, canonicals, dados estruturados e arquivos de indexação usam `mioportel.com.br`.
 
 ## Desenvolvimento local
 

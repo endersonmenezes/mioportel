@@ -30,7 +30,7 @@ Site estático em português do Brasil, publicado no GitHub Pages em `https://mi
 - Equipe: Murilo Portel, OAB/PR 94.078, e Jordana Mio, OAB/PR 112.822.
 - Endereço: Av. Cerro Azul, 572, Sala 17, Zona 02, Maringá, PR.
 - Telefone e WhatsApp: +55 (44) 3031-7751.
-- Nesta etapa, manter `contato@muriloportel.com.br`, `murilo@muriloportel.com.br` e `jordana@muriloportel.com.br`; novos endereços no domínio MIO & PORTEL permanecem em aberto.
+- E-mails: `contato@mioportel.com.br`, `murilo@mioportel.com.br` e `jordana@mioportel.com.br`.
 - Manter a política de privacidade como página separada.
 - Não inventar clientes, resultados, prêmios, depoimentos, números de casos ou outras provas comerciais.
 
