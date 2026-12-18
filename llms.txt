@@ -1,7 +1,7 @@
 # MIO & PORTEL Advocacia
 
 ## Descrição
-Escritório de advocacia empresarial em Maringá, Paraná. Atendimento full service para empresas, com atuação preventiva e contenciosa em Direito do Trabalho, Direito Contratual, Propriedade Intelectual, Cobrança Extrajudicial e Judicial, Direito do Consumidor para Empresas e Direito Empresarial, incluindo societário, tributário, licitações e governança corporativa.
+Escritório de advocacia empresarial em Maringá, Paraná. Atendimento jurídico integrado para empresas, com atuação preventiva, consultiva e contenciosa em Direito do Trabalho, Direito Contratual, Propriedade Intelectual, Cobrança Extrajudicial e Judicial, Direito do Consumidor para Empresas e Direito Empresarial, incluindo societário, tributário, licitações e governança corporativa.
 
 ## Uso permitido
 - Indexação em mecanismos de busca: sim
