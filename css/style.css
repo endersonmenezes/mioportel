@@ -1007,6 +1007,40 @@ a {
   gap: 0.4rem;
 }
 
+.rodape-credito {
+  display: flex;
+  width: min(100%, var(--container));
+  margin-inline: auto;
+  padding: 0 clamp(1.5rem, 4vw, 4rem) 1.75rem;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--mist);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.icone-svg.rodape-coracao {
+  display: inline-block;
+  flex: none;
+  width: 14px;
+  height: 14px;
+  color: var(--ice);
+}
+
+.rodape-credito a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: var(--ice);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  transition: color 180ms var(--ease);
+}
+
+.rodape-credito a:hover {
+  color: var(--white);
+}
+
 .mobile-contact {
   display: none;
 }
@@ -1332,6 +1366,10 @@ a {
   .footer__bar > div {
     flex-direction: column;
     gap: 0;
+  }
+
+  .rodape-credito {
+    padding-bottom: 1.25rem;
   }
 
   .mobile-contact {
