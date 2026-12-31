@@ -2,6 +2,7 @@
 # https://mioportel.com.br/robots.txt
 
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
 User-agent: OAI-SearchBot
